@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    /* File Management */
+    "rootDir": "./scripts",         // Where your TS source files live
+    "outDir": "./dist",             // Where compiled JS files go
+
+    /* Language & Module Settings */
+    "target": "ES6",                // Output modern JS for browsers
+    "module": "ES6",                // Use ES module imports/exports
+    "moduleResolution": "node",     // Module resolution strategy
+    "esModuleInterop": true,        // Better interop with CommonJS if needed
+
+    /* Type Checking */
+    "strict": true,                 // Enable all strict checks
+    "noImplicitAny": true,          // Disallow variables without type
+
+    /* Build Options */
+    "skipLibCheck": true,           // Skip checking .d.ts files
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": ["scripts/**/*"],      // Compile all TS files inside scripts/
+  "exclude": ["node_modules"]       // Ignore node_modules
+}
